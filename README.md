@@ -179,4 +179,4 @@ React UI
 - Add model-vs-model diff view per eval case.
 - Add a backend proxy for providers that block browser CORS requests.
 - Add more realistic agent tool-call traces and schema tests.
-- Add optional LLM-as-judge grading with strict token budgets.
+- Add optional LLM-as-judge grading with strict token usage and budget
